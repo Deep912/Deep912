@@ -1,6 +1,6 @@
 <div id="header" align="center">
 
-<img src="https://media1.giphy.com/media/3kPDmoWdBpQPNhCnUG/giphy.gif?cid=ecf05e47masvr99lx4xg6cbc370jtbe0w1q6ubxxvd0rr7mt&ep=v1_gifs_related&rid=giphy.gif&ct=s"/>
+<img src="https://media1.giphy.com/media/3kPDmoWdBpQPNhCnUG/giphy.gif?cid=ecf05e47masvr99lx4xg6cbc370jtbe0w1q6ubxxvd0rr7mt&ep=v1_gifs_related&rid=giphy.gif&ct=s" width="320"/>
 <div id="badges">
    <a href="https://linkedin.com/in/deep-chhegaliya">
   <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
@@ -20,13 +20,21 @@
 
 ### :man_technologist: About Me :
 
-I am a **Cloud & Infrastructure Engineer** and **DevOps enthusiast** <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> from India. I specialize in high-availability systems, container orchestration, and turning manual IT tasks into automated code.
+I'm Deep, a **Systems & Infrastructure Engineer** from Ahmedabad, India, moving into **Cloud & DevOps** <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">
 
-- :telescope: I’m currently working as a Systems Engineer, managing production-critical Linux environments and AWS infrastructure.
-- :seedling: I’m currently deep-diving into **Terraform**, **advanced CI/CD pipelines**, and **Azure cloud architecture**.
-- :gear: My daily driver includes automating server configurations with **Ansible**, deploying with **Docker Swarm**, and writing **Python/Bash** observability scripts.
+- :telescope: By day I look after 25+ Linux and Windows production servers at a stock brokerage, plus AWS disaster recovery.
+- :seedling: Right now I'm learning **Kubernetes** and **CI/CD with GitHub Actions** by building things and breaking them.
+- :gear: I like turning boring manual work into **Python**, **Bash** and **Ansible**.
 - :zap: In my free time, I build virtual network homelabs and take pictures.
 - :mailbox: How to reach me: [![Linkedin Badge](https://img.shields.io/badge/-linkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/deep-chhegaliya/)
+
+  ---
+
+### :rocket: Things I've built :
+
+- **[stock-price-alerts-k8s](https://github.com/Deep912/stock-price-alerts-k8s)** - a 4-service app on Kubernetes, and the CrashLoopBackOff that got me
+- **[aws-docker-app-infra](https://github.com/Deep912/aws-docker-app-infra)** - an AWS web server built with Terraform
+- **[network_monitor](https://github.com/Deep912/network_monitor)** - watches leased lines and internet links, and raises incidents when they fail
 
   ---
 
@@ -39,8 +47,8 @@ I am a **Cloud & Infrastructure Engineer** and **DevOps enthusiast** <img src="h
   <img src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original-wordmark.svg" title="Docker" alt="Docker" width="45" height="45"/> 
   <img src="https://github.com/devicons/devicon/blob/master/icons/ansible/ansible-original-wordmark.svg" title="Ansible" alt="Ansible" width="45" height="45"/> 
   <img src="https://github.com/devicons/devicon/blob/master/icons/terraform/terraform-original-wordmark.svg" title="Terraform" alt="Terraform" width="45" height="45"/> 
-  <img src="https://github.com/devicons/devicon/blob/master/icons/jenkins/jenkins-original.svg" title="Jenkins" alt="Jenkins" width="45" height="45"/> 
-  <img src="https://github.com/devicons/devicon/blob/master/icons/k3s/k3s-original-wordmark.svg" title="K3s" alt="K3s" width="45" height="45"/> 
+  <img src="https://github.com/devicons/devicon/blob/master/icons/githubactions/githubactions-original.svg" title="GitHub Actions" alt="GitHub Actions" width="45" height="45"/> 
+  <img src="https://github.com/devicons/devicon/blob/master/icons/kubernetes/kubernetes-original.svg" title="Kubernetes" alt="Kubernetes" width="45" height="45"/> 
   <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" alt="Git" width="45" height="45"/> 
   
   <br><br>
