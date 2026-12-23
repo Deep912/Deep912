@@ -43,7 +43,7 @@ I'm Deep, a **Systems & Infrastructure Engineer** from Ahmedabad, India, moving 
 <div align="center">
   <!-- Cloud & DevOps Core -->
   <img src="https://github.com/devicons/devicon/blob/master/icons/linux/linux-original.svg" title="Linux" alt="Linux" width="45" height="45"/> 
-  <img src="https://github.com/devicons/devicon/blob/master/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" title="AWS" alt="AWS" width="45" height="45"/> 
+  <img src="https://skillicons.dev/icons?i=aws" title="AWS" alt="AWS" width="45" height="45"/> 
   <img src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original-wordmark.svg" title="Docker" alt="Docker" width="45" height="45"/> 
   <img src="https://github.com/devicons/devicon/blob/master/icons/ansible/ansible-original-wordmark.svg" title="Ansible" alt="Ansible" width="45" height="45"/> 
   <img src="https://github.com/devicons/devicon/blob/master/icons/terraform/terraform-original-wordmark.svg" title="Terraform" alt="Terraform" width="45" height="45"/> 
